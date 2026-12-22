@@ -1,0 +1,6 @@
+{
+  "name": "Pencari File Duplikat",
+  "description": "Program desktop Windows pencari file duplikat berbasis Python 3.12 dan PySide6 (single-file main.py) dengan deteksi 3 tahap, send2trash, ekspor CSV, dan panduan build PyInstaller.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
