@@ -23,7 +23,7 @@ Program desktop Windows untuk mencari dan membersihkan file duplikat di PC. Coco
 
 ## Cara Pakai
 
-1. Download `PencariDuplikat.exe` dari halaman **Releases**, atau dari **Artifacts** di tab Actions
+1. Download `DupplicatFinder.exe` dari halaman **Releases**, atau dari **Artifacts** di tab Actions
 2. Jalankan file tersebut, tidak perlu install
 3. Klik **Tambah Folder** dan pilih folder yang mau dipindai
 4. Atur opsi pengabaian kalau perlu, lalu klik **Mulai Pindai**
@@ -57,7 +57,7 @@ Build menjadi `.exe` dengan PyInstaller:
 
 ```bash
 pip install pyinstaller
-pyinstaller --noconfirm --onefile --windowed --name PencariDuplikat main.py
+pyinstaller --noconfirm --onefile --windowed --name DupplicatFinder main.py
 ```
 
 Hasilnya ada di folder `dist/`.
@@ -68,7 +68,7 @@ Repo ini sudah dilengkapi workflow di `.github/workflows/build.yml`. Setiap push
 
 1. Menyiapkan Python 3.12 di runner Windows
 2. Menginstall dependency dari `requirements.txt`
-3. Mem-build `PencariDuplikat.exe` dengan PyInstaller
+3. Mem-build `DupplicatFinder.exe` dengan PyInstaller
 4. Mengunggah hasilnya sebagai artifact yang bisa diunduh dari tab **Actions**
 
 Workflow juga bisa dijalankan manual lewat tombol **Run workflow**.
